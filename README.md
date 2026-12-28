@@ -1,10 +1,10 @@
 # Watcher
 
-![Release](https://img.shields.io/badge/release-v0.8.1-10b981?style=flat-square)
+![Release](https://img.shields.io/badge/release-v0.8.3-10b981?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-2563eb?style=flat-square)
 ![GPU](https://img.shields.io/badge/GPU-NVIDIA%20GeForce%20%2F%20RTX-76b900?style=flat-square)
 
-**Скачать последнюю версию:** [GitHub Releases — Watcher v0.8.1](https://github.com/minkuta42/watcher/releases/latest)
+**Скачать последнюю версию:** [GitHub Releases — Watcher v0.8.3](https://github.com/minkuta42/watcher/releases/latest)
 
 **Watcher** — компактное нативное Windows x64 приложение для удобного и безопасного управления майнингом **SRBMiner-MULTI** на домашнем ПК с видеокартами NVIDIA.
 
